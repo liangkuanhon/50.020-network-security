@@ -1,0 +1,17 @@
+features,model,trained on,sensor (13),actuator (3),combined (4),all (20),already alerting,FA/hour,normal time in alert,precision,recall,F1
+all,DeepSAD,A · normal only,10.6/13 · 18s,2.2/3 · 120s,3.4/4 · 35s,16.2 ± 2.3,7.4,2.06,43.2%,0.212,0.873,0.337
+all,DeepSAD,B · + 4 sensor spoofs,10.8/13 · 9s,2.4/3 · 62s,3.2/4 · 9s,16.4 ± 3.0,10.0,1.45,54.5%,0.180,0.912,0.297
+all,DeepSAD,C · + 4 actuator attacks,7.2/13 · 9s,2.0/3 · 67s,1.8/4 · 79s,11.0 ± 3.4,5.6,1.12,22.5%,0.412,0.771,0.502
+all,DeepSAD,D · + 4 combined attacks,9.6/13 · 8s,3.0/3 · 4s,3.2/4 · 7s,15.8 ± 1.3,11.0,1.79,54.7%,0.168,0.874,0.281
+all,IsolationForest,A · normal only,0.2/13 · 158s,1.0/3 · 94s,0.0/4,1.2 ± 0.4,0.0,0.23,0.2%,0.031,0.001,0.001
+all,RandomForest,B · + 4 sensor spoofs,9.8/13 · 8s,2.2/3 · 4s,3.0/4 · 5s,15.0 ± 0.7,13.8,3.01,70.7%,0.141,0.945,0.245
+all,RandomForest,C · + 4 actuator attacks,0.0/13,0.0/3,0.0/4,0.0 ± 0.0,0.0,0.00,0.0%,0.000,0.000,0.000
+all,RandomForest,D · + 4 combined attacks,9.0/13 · 6s,3.0/3 · 4s,4.0/4 · 7s,16.0 ± 0.0,15.0,1.29,84.9%,0.122,0.968,0.217
+stable,DeepSAD,A · normal only,9.4/13 · 66s,2.8/3 · 119s,3.0/4 · 35s,15.2 ± 2.6,4.2,2.09,16.7%,0.425,0.834,0.548
+stable,DeepSAD,B · + 4 sensor spoofs,9.4/13 · 36s,3.0/3 · 124s,3.0/4 · 55s,15.4 ± 2.1,4.4,2.06,18.4%,0.401,0.841,0.531
+stable,DeepSAD,C · + 4 actuator attacks,6.6/13 · 96s,2.6/3 · 164s,3.0/4 · 85s,12.2 ± 2.9,2.6,1.13,11.8%,0.477,0.804,0.591
+stable,DeepSAD,D · + 4 combined attacks,9.2/13 · 48s,2.8/3 · 189s,2.6/4 · 65s,14.6 ± 2.6,4.8,2.31,28.9%,0.293,0.823,0.421
+stable,IsolationForest,A · normal only,0.0/13,0.4/3 · 89s,0.0/4,0.4 ± 0.5,0.0,0.20,0.2%,0.014,0.000,0.000
+stable,RandomForest,B · + 4 sensor spoofs,7.8/13 · 8s,2.0/3 · 62s,2.2/4 · 9s,12.0 ± 0.7,10.6,3.79,50.9%,0.176,0.877,0.292
+stable,RandomForest,C · + 4 actuator attacks,0.0/13,0.0/3,0.0/4,0.0 ± 0.0,0.0,0.04,0.1%,0.000,0.000,0.000
+stable,RandomForest,D · + 4 combined attacks,8.8/13 · 6s,2.0/3 · 62s,3.0/4 · 5s,13.8 ± 0.4,12.8,3.11,62.3%,0.157,0.941,0.269

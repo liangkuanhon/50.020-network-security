@@ -1,0 +1,10 @@
+hist_time,net_time,src,dst,appi_name,Modbus_Function_Description,SCADA_Tag,Modbus_Value,new_host,new_service,attack,Tag
+2015-12-28 10:28:50,2015-12-28 10:22:25,192.168.1.19,192.168.1.10,EtherNet/IP,,,,True,True,1,0
+2015-12-28 10:28:50,2015-12-28 10:22:25,192.168.1.19,192.168.1.10,Common Industrial Protocol,,,,True,True,1,0
+2015-12-28 10:28:50,2015-12-28 10:22:25,192.168.1.19,192.168.1.10,CIP_gen,Forward Close - Response,,Exception code: 01 - Connection failure,True,True,1,0
+2015-12-28 10:28:50,2015-12-28 10:22:25,192.168.1.19,192.168.1.10,Common Industrial Protocol - RMW (Read/Modify/Write),,,,True,True,1,0
+2015-12-28 11:28:51,2015-12-28 11:22:26,192.168.1.19,192.168.1.10,CIP_gen,Forward Close - Response,,Exception code: 01 - Connection failure,True,True,3,1
+2015-12-28 14:15:33,2015-12-28 14:09:08,192.168.1.19,192.168.1.40,EtherNet/IP,,,,True,True,10,0
+2015-12-28 14:15:33,2015-12-28 14:09:08,192.168.1.19,192.168.1.40,Common Industrial Protocol,,,,True,True,10,0
+2015-12-28 14:15:33,2015-12-28 14:09:08,192.168.1.19,192.168.1.40,CIP_gen,Forward Close - Response,,Exception code: 01 - Connection failure,True,True,10,0
+2015-12-28 14:15:33,2015-12-28 14:09:08,192.168.1.19,192.168.1.40,Common Industrial Protocol - RMW (Read/Modify/Write),,,,True,True,10,0

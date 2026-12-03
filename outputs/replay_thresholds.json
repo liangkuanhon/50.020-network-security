@@ -1,0 +1,18 @@
+{
+ "all_IsolationForest_A": 0.6459510852028197,
+ "all_DeepSAD_A": 9.993562698364258,
+ "all_DeepSAD_B": 17.310321807861328,
+ "all_DeepSAD_C": 65.33682250976562,
+ "all_DeepSAD_D": 18.924091339111328,
+ "all_RandomForest_B": 0.26244631055900564,
+ "all_RandomForest_C": 0.9198958333333335,
+ "all_RandomForest_D": 0.24455165692007796,
+ "stable_IsolationForest_A": 0.6716203404171925,
+ "stable_DeepSAD_A": 5.025603771209717,
+ "stable_DeepSAD_B": 5.958148002624512,
+ "stable_DeepSAD_C": 14.578880310058594,
+ "stable_DeepSAD_D": 5.305838108062744,
+ "stable_RandomForest_B": 0.1542104136911681,
+ "stable_RandomForest_C": 0.7873211471861467,
+ "stable_RandomForest_D": 0.1734652474825055
+}

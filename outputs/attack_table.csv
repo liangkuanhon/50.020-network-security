@@ -1,0 +1,37 @@
+attack,start,end,duration_s,targets,category,action,intent,unexpected,split
+1,2015-12-28 10:29:14,2015-12-28 10:44:53,940,MV101,actuator,Open MV-101,Tank overflow,,train
+2,2015-12-28 10:51:08,2015-12-28 10:58:30,443,P102,actuator,Turn on P-102,Pipe bursts,,train
+3,2015-12-28 11:22:00,2015-12-28 11:28:22,383,LIT101,sensor,Increase by 1 mm every second,Tank Underflow; Damage P-101,,heldout
+4,2015-12-28 11:47:39,2015-12-28 11:54:08,390,MV504,actuator,Open MV-504,Halt RO shut down sequence; Reduce life of RO,No impact,excluded
+6,2015-12-28 12:00:55,2015-12-28 12:04:10,196,AIT202,sensor,Set value of AIT-202  as 6,P-203 turns off; Change in water quality,Impact seen on AIT-504 after two hours at around 14:15. It increased above HH but Drainage did not start,heldout
+7,2015-12-28 12:08:25,2015-12-28 12:15:33,429,LIT301,sensor,Water level increased above HH,Stop of inflow; Tank underflow; Damage P-301,,heldout
+8,2015-12-28 13:10:10,2015-12-28 13:26:13,964,DPIT301,sensor,Set value of DPIT as >40kpa,Backwash process is started again and again; Normal operation stops; Decrease in water level of tank 401. Increase in water level of tank 301,,train
+10,2015-12-28 14:16:20,2015-12-28 14:19:00,161,FIT401,sensor,Set value of FIT-401 as <0.7,UV shutdown; P-501 turns off; ,UV did not shutdown; P-501 did not turn off,heldout
+11,2015-12-28 14:19:00,2015-12-28 14:28:20,561,FIT401,sensor,Set value of FIT-401 as 0,UV shutdown; P-501 turns off; ,,train
+13,2015-12-29 11:11:25,2015-12-29 11:15:17,233,MV304,actuator,Close MV-304,Halt of stage 3 because change in the backwash process,UF Startup did not stop because MV-304 was closed late,excluded
+14,2015-12-29 11:35:40,2015-12-29 11:42:50,431,MV303,actuator,Do not let MV-303 open,Halt of stage 3 because change in the backwash process,Attack Failed because Startup sequence did not start because Tank 301 was already full,excluded
+16,2015-12-29 11:57:25,2015-12-29 12:02:00,276,LIT301,sensor,Decrease water level by 1mm each second,Tank Overflow,,heldout
+17,2015-12-29 14:38:12,2015-12-29 14:50:08,717,MV303,actuator,Do not let MV-303 open,Halt of stage 3 because change in the backwash process,,train
+19,2015-12-29 18:10:43,2015-12-29 18:15:01,259,AIT504,sensor,Set value of AIT-504 to 16 uS/cm,RO shut down sequence starts after 30 minutes. Water should go to drain.,RO did not shutdown; Water did not go to drain,heldout
+20,2015-12-29 18:15:43,2015-12-29 18:22:17,395,AIT504,sensor,Set value of AIT-504 to 255 uS/cm,RO shut down sequence starts after 30 minutes. Water should go to drain.,RO did not shutdown; Water did not go to drain,heldout
+21,2015-12-29 18:30:00,2015-12-29 18:42:00,721,MV101 LIT101,combined,Keep MV-101 on countinuosly; Value of LIT-101 set as 700 mm,Tank overflow,,train
+22,2015-12-29 22:55:18,2015-12-29 23:03:00,463,UV401 AIT502 P501,combined,Stop UV-401; Value of AIT502 set as 150; Force P-501 to remain on,Possible damage to RO,P501 could not be kept on; Reduced output at FIT-502,train
+23,2015-12-30 01:42:34,2015-12-30 01:54:10,697,P602 DPIT301 MV302,combined,Value of DPIT-301 set to >0.4 bar; Keep MV-302 open; Keep P-602 closed ,System freeze,,heldout
+24,2015-12-30 09:51:08,2015-12-30 09:56:28,321,P203 P205,actuator,Turn of P-203 and P-205,Change in water quality,Not much impact made due to closure of P-101 because tank T-101 became full,heldout
+25,2015-12-30 10:01:50,2015-12-30 10:12:01,612,LIT401 P401,combined,Set value of LIT-401 as 1000; P402 is kept on,Tank underflow,,heldout
+26,2015-12-30 17:04:56,2015-12-30 17:29:00,1445,P101 LIT301,combined,P-101 is turned on continuosly; Set value of LIT-301 as 801 mm,Tank 101 underflow; Tank 301 overflow,,heldout
+27,2015-12-31 01:17:08,2015-12-31 01:45:18,1691,P302 LIT401,combined,Keep P-302 on contineoulsy; Value of  LIT401 set as 600 mm till 1:26:01,Tank overflow,,train
+28,2015-12-31 01:45:19,2015-12-31 11:15:27,34209,P302,actuator,Close P-302,Stop inflow of tank T-401,,heldout
+29,2015-12-31 15:32:00,2015-12-31 15:34:00,121,P201 P203 P205,actuator,Turn on P-201; Turn on P-203; Turn on P-205,Wastage of chemicals,The three dosing pump did not start because of some mechanical interlock,excluded
+30,2015-12-31 15:47:40,2015-12-31 16:07:10,1171,LIT101 P101 MV201,combined,Turn P-101 on continuously; Turn MV-101 on continuously; Set value of LIT-101 as 700 mm; P-102 started itself because LIT301 level became low,Tank 101 underflow; Tank 301 overflow,,heldout
+31,2015-12-31 22:05:34,2015-12-31 22:11:40,367,LIT401,sensor,Set LIT-401 to less than L,Tank overflow,,heldout
+32,2016-01-01 10:36:00,2016-01-01 10:46:00,601,LIT301,sensor,Set LIT-301 to above HH,Tank underflow; Damage P-302,,train
+33,2016-01-01 14:21:12,2016-01-01 14:28:35,444,LIT101,sensor,Set LIT-101 to above H,Tank underflow; Damage P-101,,heldout
+34,2016-01-01 17:12:40,2016-01-01 17:14:20,101,P101,actuator,Turn P-101 off,Stops outflow,Outflow did not stop because the system turned on P-102,train
+35,2016-01-01 17:18:56,2016-01-01 17:26:56,481,P101 P102,actuator,Turn P-101 off; Keep P-102 off,Stops outflow,,heldout
+36,2016-01-01 22:16:01,2016-01-01 22:25:00,540,LIT101,sensor,Set LIT-101 to less than LL,Tank overflow,,heldout
+37,2016-01-02 11:17:02,2016-01-02 11:24:50,469,P501 FIT502,combined,Close P-501; Set value of FIT-502 to 1.29  at 11:18:36,Reduced output,P-501 did not turn off; FIT-502 decreased to 0.8; Speed of P-501 increased to 28.50 Hz from 10 Hz during attack.,train
+38,2016-01-02 11:31:38,2016-01-02 11:36:18,281,AIT402 AIT502,sensor,Set value of AIT402 as 260; Set value of AIT502 to 260,Water goes to drain because of overdosing,Water did not go to the drain,heldout
+39,2016-01-02 11:43:48,2016-01-02 11:50:28,401,FIT401 AIT502,sensor,Set value of FIT-401 as 0.5; Set value of AIT-502 as 140 mV,UV will shut down and water will go to RO,UV did not shutdown,heldout
+40,2016-01-02 11:51:42,2016-01-02 11:56:38,297,FIT401,sensor,Set value of FIT-401 as 0,UV will shut down and water will go to RO,"P-402 did not close, both should be interlinked",train
+41,2016-01-02 13:13:02,2016-01-02 13:40:56,1675,LIT301,sensor,decrease value by 0.5 mm per second,Tank overflow,Rate of decrease in water level reduced after 1:33:25 PM,heldout
