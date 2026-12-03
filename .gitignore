@@ -1,4 +1,4 @@
-data/
+data/raw
 .venv/
 *.Zone.Identifier
 .ipynb_checkpoints/
