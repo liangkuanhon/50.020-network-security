@@ -1,0 +1,31 @@
+{
+ "exp": "s1_metrics",
+ "train_tag": "baseline",
+ "window": 120,
+ "stride": 10,
+ "startup_drop": 21600,
+ "val_frac": 0.2,
+ "buffer": 600,
+ "threshold_q": 0.999,
+ "label_cap": 200,
+ "label_skip": 30,
+ "clip": 10.0,
+ "split_seed": 22,
+ "excluded_attacks": [
+  4,
+  13,
+  14,
+  29
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "stable_range": 2.0,
+ "net_offset": 385,
+ "calib_end": "2015-12-29 10:00:00",
+ "fa_budget": 0.01
+}
